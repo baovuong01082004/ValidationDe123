@@ -1,0 +1,16 @@
+/* Màu nền cho header và footer */
+.navbar, .footer-info {
+    background-color: #003366; /* Màu xanh đậm */
+}
+
+/* Căn giữa các icon hành động */
+.action-buttons {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+/* Đảm bảo modal-footer có nền */
+.modal-footer {
+    background-color: #f8f9fa;
+}
